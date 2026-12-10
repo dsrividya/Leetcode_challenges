@@ -130,6 +130,7 @@
 | [0889-buddy-strings](https://github.com/dsrividya/Leetcode_challenges/tree/master/0889-buddy-strings) |
 | [0953-reverse-only-letters](https://github.com/dsrividya/https-github.com-dsrividya-simplecodes/tree/master/0953-reverse-only-letters) |
 | [1044-find-common-characters](https://github.com/dsrividya/https-github.com-dsrividya-simplecodes/tree/master/1044-find-common-characters) |
+| [1374-generate-a-string-with-characters-that-have-odd-counts](https://github.com/dsrividya/Leetcode_challenges/tree/master/1374-generate-a-string-with-characters-that-have-odd-counts) |
 | [1894-merge-strings-alternately](https://github.com/dsrividya/https-github.com-dsrividya-simplecodes/tree/master/1894-merge-strings-alternately) |
 ## Stack
 |  |
