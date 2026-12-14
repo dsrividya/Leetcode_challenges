@@ -127,6 +127,7 @@
 | [0551-student-attendance-record-i](https://github.com/dsrividya/Leetcode_challenges/tree/master/0551-student-attendance-record-i) |
 | [0782-jewels-and-stones](https://github.com/dsrividya/Leetcode_challenges/tree/master/0782-jewels-and-stones) |
 | [0841-shortest-distance-to-a-character](https://github.com/dsrividya/https-github.com-dsrividya-simplecodes/tree/master/0841-shortest-distance-to-a-character) |
+| [0844-backspace-string-compare](https://github.com/dsrividya/Leetcode_challenges/tree/master/0844-backspace-string-compare) |
 | [0889-buddy-strings](https://github.com/dsrividya/Leetcode_challenges/tree/master/0889-buddy-strings) |
 | [0953-reverse-only-letters](https://github.com/dsrividya/https-github.com-dsrividya-simplecodes/tree/master/0953-reverse-only-letters) |
 | [1044-find-common-characters](https://github.com/dsrividya/https-github.com-dsrividya-simplecodes/tree/master/1044-find-common-characters) |
@@ -143,6 +144,7 @@
 | [0232-implement-queue-using-stacks](https://github.com/dsrividya/Leetcode_challenges/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/dsrividya/https-github.com-dsrividya-simplecodes/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/dsrividya/Leetcode_challenges/tree/master/0496-next-greater-element-i) |
+| [0844-backspace-string-compare](https://github.com/dsrividya/Leetcode_challenges/tree/master/0844-backspace-string-compare) |
 | [0933-increasing-order-search-tree](https://github.com/dsrividya/Leetcode_challenges/tree/master/0933-increasing-order-search-tree) |
 ## Array
 |  |
@@ -324,6 +326,7 @@
 | [0258-add-digits](https://github.com/dsrividya/https-github.com-dsrividya-simplecodes/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/dsrividya/https-github.com-dsrividya-simplecodes/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/dsrividya/https-github.com-dsrividya-simplecodes/tree/master/0415-add-strings) |
+| [0844-backspace-string-compare](https://github.com/dsrividya/Leetcode_challenges/tree/master/0844-backspace-string-compare) |
 | [0861-flipping-an-image](https://github.com/dsrividya/https-github.com-dsrividya-simplecodes/tree/master/0861-flipping-an-image) |
 | [2295-replace-elements-in-an-array](https://github.com/dsrividya/Leetcode_challenges/tree/master/2295-replace-elements-in-an-array) |
 | [2553-separate-the-digits-in-an-array](https://github.com/dsrividya/Leetcode_challenges/tree/master/2553-separate-the-digits-in-an-array) |
@@ -380,6 +383,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/dsrividya/https-github.com-dsrividya-simplecodes/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/dsrividya/https-github.com-dsrividya-simplecodes/tree/master/0392-is-subsequence) |
 | [0841-shortest-distance-to-a-character](https://github.com/dsrividya/https-github.com-dsrividya-simplecodes/tree/master/0841-shortest-distance-to-a-character) |
+| [0844-backspace-string-compare](https://github.com/dsrividya/Leetcode_challenges/tree/master/0844-backspace-string-compare) |
 | [0861-flipping-an-image](https://github.com/dsrividya/https-github.com-dsrividya-simplecodes/tree/master/0861-flipping-an-image) |
 | [0908-middle-of-the-linked-list](https://github.com/dsrividya/https-github.com-dsrividya-simplecodes/tree/master/0908-middle-of-the-linked-list) |
 | [0941-sort-array-by-parity](https://github.com/dsrividya/https-github.com-dsrividya-simplecodes/tree/master/0941-sort-array-by-parity) |
